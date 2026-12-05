@@ -1,0 +1,7 @@
+# 版权教材不入仓
+material/
+小学数学/material/
+
+# Office 临时文件
+~$*
+*.tmp
